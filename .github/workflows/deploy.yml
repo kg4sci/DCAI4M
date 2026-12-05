@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          lfs: false   # the repo hosts a 236 MB LFS archive that Pages deploy never needs
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
