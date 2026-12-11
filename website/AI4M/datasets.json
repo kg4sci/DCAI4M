@@ -7434,8 +7434,22 @@
       "source": "final_table",
       "report_url": "reviews/paper_a3ca8a1e4918e58b.md"
     },
-    "score": 1.56,
-    "score_source": "agent"
+    "score": 1.44,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 3,
+        "U": 0,
+        "P": 1,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "opal-bench",
@@ -7487,8 +7501,22 @@
       },
       "source": "final_table"
     },
-    "score": 1.0,
-    "score_source": "agent"
+    "score": 1.06,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 0,
+        "P": 0,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "cspbench",
@@ -7540,8 +7568,22 @@
       },
       "source": "final_table"
     },
-    "score": 2.0,
-    "score_source": "agent"
+    "score": 1.56,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 0,
+        "P": 0,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "matscibench-cm",
@@ -7593,8 +7635,22 @@
       },
       "source": "final_table"
     },
-    "score": 1.67,
-    "score_source": "agent"
+    "score": 1.72,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 3,
+        "P": 0,
+        "E": 2,
+        "R": 2,
+        "C": 1
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "matformbench",
@@ -7646,8 +7702,22 @@
       },
       "source": "final_table"
     },
-    "score": 2.33,
-    "score_source": "agent"
+    "score": 2.11,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 3,
+        "I": 3,
+        "G": 3,
+        "U": 0,
+        "P": 3,
+        "E": 0,
+        "R": 2,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "idtoolkit",
@@ -7699,8 +7769,22 @@
       },
       "source": "final_table"
     },
-    "score": 2.33,
-    "score_source": "agent"
+    "score": 2.06,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 3,
+        "I": 3,
+        "G": 2,
+        "U": 0,
+        "P": 3,
+        "E": 0,
+        "R": 2,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "pmo-mol-opt",
@@ -7752,8 +7836,22 @@
       },
       "source": "final_table"
     },
-    "score": 2.11,
-    "score_source": "agent"
+    "score": 1.83,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 3,
+        "I": 3,
+        "G": 1,
+        "U": 0,
+        "P": 3,
+        "E": 0,
+        "R": 1,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "olympus-bench",
@@ -7806,7 +7904,21 @@
       "source": "final_table"
     },
     "score": 2.44,
-    "score_source": "agent"
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 4,
+        "A": 3,
+        "I": 3,
+        "G": 2,
+        "U": 3,
+        "P": 3,
+        "E": 1,
+        "R": 2,
+        "C": 1
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "bo-experimental-materials",
@@ -7858,8 +7970,22 @@
       },
       "source": "final_table"
     },
-    "score": 2.56,
-    "score_source": "agent"
+    "score": 2.44,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 4,
+        "A": 3,
+        "I": 3,
+        "G": 1,
+        "U": 2,
+        "P": 3,
+        "E": 2,
+        "R": 2,
+        "C": 1
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "geom-drugs-revisited",
@@ -7911,8 +8037,22 @@
       },
       "source": "final_table"
     },
-    "score": 1.33,
-    "score_source": "agent"
+    "score": 1.17,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 0,
+        "P": 1,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "diffusion-3d-molgen",
@@ -7964,8 +8104,22 @@
       },
       "source": "final_table"
     },
-    "score": 0.67,
-    "score_source": "agent"
+    "score": 0.83,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 0,
+        "P": 1,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "molgenbench",
@@ -8017,8 +8171,22 @@
       },
       "source": "final_table"
     },
-    "score": 1.44,
-    "score_source": "agent"
+    "score": 1.56,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 3,
+        "U": 0,
+        "P": 1,
+        "E": 2,
+        "R": 2,
+        "C": 1
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "sddbench",
@@ -8070,8 +8238,22 @@
       },
       "source": "final_table"
     },
-    "score": 1.44,
-    "score_source": "agent"
+    "score": 1.56,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 3,
+        "G": 2,
+        "U": 0,
+        "P": 2,
+        "E": 1,
+        "R": 2,
+        "C": 1
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "photonics-opt-testbed",
@@ -8123,8 +8305,22 @@
       },
       "source": "final_table"
     },
-    "score": 1.44,
-    "score_source": "agent"
+    "score": 1.61,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 3,
+        "I": 3,
+        "G": 2,
+        "U": 0,
+        "P": 3,
+        "E": 0,
+        "R": 2,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   },
   {
     "id": "generative-csp-prototype",
@@ -8176,7 +8372,21 @@
       },
       "source": "final_table"
     },
-    "score": 1.67,
-    "score_source": "agent"
+    "score": 1.44,
+    "score_source": "final_avg",
+    "expert_review": {
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 0,
+        "P": 1,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "expert_xy_reeval"
+    }
   }
 ]
