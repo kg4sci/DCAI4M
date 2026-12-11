@@ -7381,5 +7381,802 @@
     "proposing_paper": null,
     "citations": [],
     "task_type": "Property Prediction"
+  },
+  {
+    "id": "mgb",
+    "name": "MGB (Material Generation Benchmark)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2025,
+    "scale": "4 task families; includes Perov-5, Carbon-24, MPTS-52 and MOF data",
+    "description": "Crystal structure prediction, de novo generation, MOF structure prediction and out-of-distribution generation",
+    "url": "https://openreview.net/forum?id=K15Dqxm0ge",
+    "doi": "",
+    "material_system": "Inorganic crystals / MOFs",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 1, 9, 17; uniformly covers CSP, de novo generation and OOD, and adds MOF; distinguishes per-task data and metrics",
+    "agent_review": {
+      "paper_id": "paper_a3ca8a1e4918e58b",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 1,
+        "U": 3,
+        "P": 2,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table",
+      "report_url": "reviews/paper_a3ca8a1e4918e58b.md"
+    },
+    "linked_papers": [
+      "MGB (Material Generation Benchmark)"
+    ],
+    "proposing_paper": "MGB: The Material Generation Benchmark",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_a3ca8a1e4918e58b",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 1,
+        "U": 3,
+        "P": 2,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table",
+      "report_url": "reviews/paper_a3ca8a1e4918e58b.md"
+    },
+    "score": 1.56,
+    "score_source": "agent"
+  },
+  {
+    "id": "opal-bench",
+    "name": "OPAL-Bench (polymorph-aware CSP evaluation)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2026,
+    "scale": "4 datasets; 7 CSP and 2 SICSP methods",
+    "description": "Crystal structure prediction and symmetry-informed prediction; polymorph matching with geometric/physical metrics",
+    "url": "https://bcv-uniandes.github.io/OPAL-WP/",
+    "doi": "10.48550/arXiv.2611.10380",
+    "material_system": "Inorganic crystals / polymorphs",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 9, 15; distinguishes whether symmetry information is provided, using polymorph-aware, rotation-invariant continuous geometric and physical distances",
+    "agent_review": {
+      "paper_id": "paper_1f6fd0619f60fde4",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 1,
+        "P": 0,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "OPAL-Bench (polymorph-aware CSP evaluation)"
+    ],
+    "proposing_paper": "Quantitative Assessment of Crystal Structure Prediction",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_1f6fd0619f60fde4",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 2,
+        "G": 2,
+        "U": 1,
+        "P": 0,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 1.0,
+    "score_source": "agent"
+  },
+  {
+    "id": "cspbench",
+    "name": "CSPBench",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2024,
+    "scale": "180 test crystals; compares 13 algorithms",
+    "description": "Crystal structure prediction test structures for given compositions, with unified metrics and method comparison",
+    "url": "https://arxiv.org/abs/2407.00733",
+    "doi": "10.48550/arXiv.2407.00733",
+    "material_system": "Inorganic crystals",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 9, 15; evaluates generative and search algorithms on a unified CSP test set; includes template, classical search and ML-potential methods",
+    "agent_review": {
+      "paper_id": "paper_7c0119155911855b",
+      "scores": {
+        "O": 3,
+        "A": 3,
+        "I": 3,
+        "G": 3,
+        "U": 3,
+        "P": 3,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "CSPBench"
+    ],
+    "proposing_paper": "CSPBench: A Benchmark and Critical Evaluation of Crystal Structure Prediction",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_7c0119155911855b",
+      "scores": {
+        "O": 3,
+        "A": 3,
+        "I": 3,
+        "G": 3,
+        "U": 3,
+        "P": 3,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 2.0,
+    "score_source": "agent"
+  },
+  {
+    "id": "matscibench-cm",
+    "name": "MatSciBench (condensed-matter ML platform)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2026,
+    "scale": "Crystal-generation part compares 4 generative models; includes other prediction tasks",
+    "description": "Condensed-matter machine-learning evaluation platform; includes unconditional and target-formation-energy-conditioned crystal generation",
+    "url": "https://cpb.iphy.ac.cn/article/doi/10.1088/1674-1056/ae88e3",
+    "doi": "10.1088/1674-1056/ae88e3",
+    "material_system": "Condensed-matter materials / crystals",
+    "task": "Generation & Inverse Design",
+    "usage": "Evaluates structural and compositional validity, match rate, novelty and target-property attainment; distinct from the same-named materials-science QA MatSciBench",
+    "agent_review": {
+      "paper_id": "paper_d901f3f7f4c800b6",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 3,
+        "G": 1,
+        "U": 3,
+        "P": 2,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "MatSciBench (condensed-matter ML platform)"
+    ],
+    "proposing_paper": "MatSciBench: A flexible benchmarking platform for machine learning in condensed matter science",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_d901f3f7f4c800b6",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 3,
+        "G": 1,
+        "U": 3,
+        "P": 2,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 1.67,
+    "score_source": "agent"
+  },
+  {
+    "id": "matformbench",
+    "name": "MatFormBench",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Simulated",
+    "data_type_source": "online",
+    "year": 2026,
+    "scale": "39 algorithms; 5 difficulty levels; 1170 algorithm-task evaluations reported",
+    "description": "Synthesis-oracle-based materials formulation and target-property inverse design tasks",
+    "url": "https://github.com/DeepVerse/MatFormBench",
+    "doi": "10.48550/arXiv.2605.26741",
+    "material_system": "Materials formulations / multi-component systems",
+    "task": "Generation & Inverse Design; Sequential Optimization",
+    "usage": "Cross-referenced with entries 5, 7; extends outputs from structures to formulations, comparing target hits, search efficiency and robustness; responses are synthetic, not experimental measurements",
+    "agent_review": {
+      "paper_id": "paper_6d3bfbf22fb2d2fb",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 3,
+        "U": 4,
+        "P": 3,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "MatFormBench"
+    ],
+    "proposing_paper": "MatFormBench: A Benchmarking Evaluation Framework for Target-Driven Materials Formulation",
+    "citations": [],
+    "task_type": "Generation & Inverse Design; Sequential Optimization",
+    "review": {
+      "paper_id": "paper_6d3bfbf22fb2d2fb",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 3,
+        "U": 4,
+        "P": 3,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 2.33,
+    "score_source": "agent"
+  },
+  {
+    "id": "idtoolkit",
+    "name": "IDToolkit (nanophotonic inverse design)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Simulated",
+    "data_type_source": "online",
+    "year": 2023,
+    "scale": "3 photonic design tasks; 10 inverse-design methods",
+    "description": "Simulator-based radiative cooling, thermophotovoltaic selective emission and structural-color filter tasks",
+    "url": "https://github.com/ThyrixYang/IDToolkit",
+    "doi": "10.1145/3580305.3599385",
+    "material_system": "Nanophotonic devices / multilayer thin films",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 16, 18; adds multilayer optical devices and different parameter spaces, compared by simulator, target error and budget",
+    "agent_review": {
+      "paper_id": "paper_7fba3b855ddaba3c",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 3,
+        "U": 2,
+        "P": 3,
+        "E": 0,
+        "R": 2,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "IDToolkit (nanophotonic inverse design)"
+    ],
+    "proposing_paper": "IDToolkit: A Toolkit for Benchmarking and Developing Inverse Design Algorithms in Nanophotonics",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_7fba3b855ddaba3c",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 3,
+        "U": 2,
+        "P": 3,
+        "E": 0,
+        "R": 2,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 2.33,
+    "score_source": "agent"
+  },
+  {
+    "id": "pmo-mol-opt",
+    "name": "PMO (Practical Molecular Optimization)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2022,
+    "scale": "23 single-objective tasks; 25 algorithms; main budget of 10000 oracle calls",
+    "description": "Target-driven molecular optimization under a fixed oracle budget; includes GuacaMol-derived objectives",
+    "url": "https://github.com/wenhao-gao/mol_opt",
+    "doi": "10.48550/arXiv.2206.12411",
+    "material_system": "Organic small molecules",
+    "task": "Generation & Inverse Design; Sequential Optimization",
+    "usage": "Cross-referenced with entries 10, 11; emphasizes sample efficiency under scoring-query budgets and optimization curves; tasks include drug properties and partly overlap with GuacaMol",
+    "agent_review": {
+      "paper_id": "paper_6347abc937f3db03",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 2,
+        "U": 2,
+        "P": 3,
+        "E": 1,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "PMO (Practical Molecular Optimization)"
+    ],
+    "proposing_paper": "Sample Efficiency Matters: A Benchmark for Practical Molecular Optimization",
+    "citations": [],
+    "task_type": "Generation & Inverse Design; Sequential Optimization",
+    "review": {
+      "paper_id": "paper_6347abc937f3db03",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 2,
+        "U": 2,
+        "P": 3,
+        "E": 1,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 2.11,
+    "score_source": "agent"
+  },
+  {
+    "id": "olympus-bench",
+    "name": "Olympus (noisy optimization & experiment planning)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2021,
+    "scale": "Multiple experimental tasks with 18 planning strategies; scale varies by version",
+    "description": "Chemistry and materials experimental data with probabilistic-model simulated responses, for evaluating sequential experiment planning",
+    "url": "https://github.com/the-matter-lab/olympus",
+    "doi": "10.1088/2632-2153/abedc8",
+    "material_system": "Chemistry / materials experimental systems",
+    "task": "Sequential Optimization",
+    "usage": "Cross-referenced with entries 6, 7; uses simulators trained on experimental data to test noise, optimization efficiency and planners; not equivalent to real-time experiments",
+    "agent_review": {
+      "paper_id": "paper_b50c00133dff146c",
+      "scores": {
+        "O": 4,
+        "A": 3,
+        "I": 3,
+        "G": 2,
+        "U": 3,
+        "P": 3,
+        "E": 1,
+        "R": 2,
+        "C": 1
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "Olympus (noisy optimization & experiment planning)"
+    ],
+    "proposing_paper": "Olympus: a benchmarking framework for noisy optimization and experiment planning",
+    "citations": [],
+    "task_type": "Sequential Optimization",
+    "review": {
+      "paper_id": "paper_b50c00133dff146c",
+      "scores": {
+        "O": 4,
+        "A": 3,
+        "I": 3,
+        "G": 2,
+        "U": 3,
+        "P": 3,
+        "E": 1,
+        "R": 2,
+        "C": 1
+      },
+      "source": "final_table"
+    },
+    "score": 2.44,
+    "score_source": "agent"
+  },
+  {
+    "id": "bo-experimental-materials",
+    "name": "Bayesian optimization across experimental materials domains",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Experimental",
+    "data_type_source": "online",
+    "year": 2021,
+    "scale": "5 experimental materials datasets",
+    "description": "Pool-based active learning and Bayesian optimization comparison on measured experimental data",
+    "url": "https://www.nature.com/articles/s41524-021-00656-9",
+    "doi": "10.1038/s41524-021-00656-9",
+    "material_system": "Carbon nanotubes/polymers, silver nanoparticles, perovskites, etc.",
+    "task": "Sequential Optimization",
+    "usage": "Cross-referenced with entry 7; replays optimization on existing experimental data, comparing surrogate models and random strategies; does not generate new material structures",
+    "agent_review": {
+      "paper_id": "paper_2d8906efb9ac693a",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 2,
+        "U": 2,
+        "P": 3,
+        "E": 2,
+        "R": 2,
+        "C": 1
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "Bayesian optimization across experimental materials domains"
+    ],
+    "proposing_paper": "Benchmarking the Performance of Bayesian Optimization Across Multiple Experimental Materials Science Domains",
+    "citations": [],
+    "task_type": "Sequential Optimization",
+    "review": {
+      "paper_id": "paper_2d8906efb9ac693a",
+      "scores": {
+        "O": 4,
+        "A": 4,
+        "I": 3,
+        "G": 2,
+        "U": 2,
+        "P": 3,
+        "E": 2,
+        "R": 2,
+        "C": 1
+      },
+      "source": "final_table"
+    },
+    "score": 2.56,
+    "score_source": "agent"
+  },
+  {
+    "id": "geom-drugs-revisited",
+    "name": "GEOM-Drugs Revisited (3D molecule generation)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2025,
+    "scale": "Based on the revised GEOM-Drugs data and multiple 3D generative models",
+    "description": "Recleans GEOM-Drugs and revises valence, energy and geometric-quality evaluation",
+    "url": "https://github.com/isayevlab/geom-drugs-3dgen-evaluation",
+    "doi": "10.1039/D5DD00206K",
+    "material_system": "3D organic molecules",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 12, 13; evaluates protein-pocket-free 3D molecular generation, using GFN2-xTB to assess energy/geometry",
+    "agent_review": {
+      "paper_id": "paper_36477d06fa789b5d",
+      "scores": {
+        "O": 3,
+        "A": 0,
+        "I": 3,
+        "G": 1,
+        "U": 3,
+        "P": 2,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "GEOM-Drugs Revisited (3D molecule generation)"
+    ],
+    "proposing_paper": "GEOM-Drugs Revisited: Toward More Chemically Accurate Benchmarks for 3D Molecule Generation",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_36477d06fa789b5d",
+      "scores": {
+        "O": 3,
+        "A": 0,
+        "I": 3,
+        "G": 1,
+        "U": 3,
+        "P": 2,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 1.33,
+    "score_source": "agent"
+  },
+  {
+    "id": "diffusion-3d-molgen",
+    "name": "Diffusion-based 3D molecular generation benchmark",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2025,
+    "scale": "2 datasets; 9 classes of 3D molecular diffusion models",
+    "description": "Compares chemical and geometric quality of 3D diffusion-generated molecules on QM9 and GEOM-Drugs",
+    "url": "https://github.com/QYFfly/diffmol",
+    "doi": "10.1021/acsomega.5c05077",
+    "material_system": "Organic small molecules / 3D molecules",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 12, 13; compares 2D-graph validity, 3D bond lengths/angles and distributions; a model-comparison study",
+    "agent_review": {
+      "paper_id": "paper_fdbf520dd527d4b5",
+      "scores": {
+        "O": 3,
+        "A": 0,
+        "I": 1,
+        "G": 0,
+        "U": 0,
+        "P": 2,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "Diffusion-based 3D molecular generation benchmark"
+    ],
+    "proposing_paper": "Comprehensive Benchmark Study of Diffusion-Based 3D Molecular Generation Models",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_fdbf520dd527d4b5",
+      "scores": {
+        "O": 3,
+        "A": 0,
+        "I": 1,
+        "G": 0,
+        "U": 0,
+        "P": 2,
+        "E": 0,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 0.67,
+    "score_source": "agent"
+  },
+  {
+    "id": "molgenbench",
+    "name": "MolGenBench (structure-based drug discovery)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2026,
+    "scale": "Covers de novo generation and fragment/activity-based lead-optimization scenarios",
+    "description": "De novo molecular generation under protein-pocket conditions and hit-to-lead optimization",
+    "url": "https://www.nature.com/articles/s41467-026-78105-8",
+    "doi": "10.1038/s41467-026-78105-8",
+    "material_system": "Protein pockets / organic ligands",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entry 13; adds optimization given a lead or fragment, evaluating target binding, molecular properties and conformation; drug-design oriented",
+    "agent_review": {
+      "paper_id": "paper_3b46ba3d5beed3a8",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 1,
+        "G": 2,
+        "U": 1,
+        "P": 1,
+        "E": 2,
+        "R": 1,
+        "C": 1
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "MolGenBench (structure-based drug discovery)"
+    ],
+    "proposing_paper": "Evaluating generative models for structure-based drug discovery from de novo design to lead optimization",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_3b46ba3d5beed3a8",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 1,
+        "G": 2,
+        "U": 1,
+        "P": 1,
+        "E": 2,
+        "R": 1,
+        "C": 1
+      },
+      "source": "final_table"
+    },
+    "score": 1.44,
+    "score_source": "agent"
+  },
+  {
+    "id": "sddbench",
+    "name": "SDDBench (synthesizable drug design)",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2024,
+    "scale": "Multiple representative molecular generative models; data and evaluation settings in the paper",
+    "description": "Synthesis-route feasibility assessment composed of retrosynthetic planning and forward reaction prediction",
+    "url": "https://github.com/SongtaoLiu0823/SDDBench",
+    "doi": "10.48550/arXiv.2411.08306",
+    "material_system": "Organic molecules / drug molecules",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 10, 11, 13; supplements route round-trip consistency and search success rate; drug-molecule scenarios",
+    "agent_review": {
+      "paper_id": "paper_02be10fdd240ce97",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 3,
+        "G": 2,
+        "U": 0,
+        "P": 2,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "SDDBench (synthesizable drug design)"
+    ],
+    "proposing_paper": "Evaluating Molecule Synthesizability via Retrosynthetic Planning and Reaction Prediction",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_02be10fdd240ce97",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 3,
+        "G": 2,
+        "U": 0,
+        "P": 2,
+        "E": 1,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 1.44,
+    "score_source": "agent"
+  },
+  {
+    "id": "photonics-opt-testbed",
+    "name": "Photonics Optimization Testbed",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Simulated",
+    "data_type_source": "online",
+    "year": 2024,
+    "scale": "Multiple public numerical-optimization tasks with reproducible instances",
+    "description": "Photonic topology-optimization tests including metalenses, waveguide mode conversion and resonant cavities",
+    "url": "https://github.com/NanoComp/photonics-opt-testbed",
+    "doi": "10.1364/JOSAB.506412",
+    "material_system": "Metalenses / waveguides / optical resonators",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 16, 18; validates topology design and optimization algorithms for complex photonic devices; a general numerical-optimization testbed, not proposed specifically for generative AI",
+    "agent_review": {
+      "paper_id": "paper_2062c6ef64c596d1",
+      "scores": {
+        "O": 0,
+        "A": 3,
+        "I": 0,
+        "G": 3,
+        "U": 3,
+        "P": 3,
+        "E": 0,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "Photonics Optimization Testbed"
+    ],
+    "proposing_paper": "Validation and characterization of algorithms and software for photonics inverse design",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_2062c6ef64c596d1",
+      "scores": {
+        "O": 0,
+        "A": 3,
+        "I": 0,
+        "G": 3,
+        "U": 3,
+        "P": 3,
+        "E": 0,
+        "R": 1,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 1.44,
+    "score_source": "agent"
+  },
+  {
+    "id": "generative-csp-prototype",
+    "name": "Deep generative CSP & prototype-dependence test",
+    "category": "Benchmarks & Evaluation",
+    "data_type": "Hybrid",
+    "data_type_source": "online",
+    "year": 2026,
+    "scale": "12 generative methods; 180 test structures and a 46-case leakage-controlled subset",
+    "description": "Comparison of multiple generative CSP methods with template retrieval, removing prototype families to test dependence",
+    "url": "https://arxiv.org/abs/2609.26502",
+    "doi": "10.48550/arXiv.2609.26502",
+    "material_system": "Inorganic crystals / structure prototypes",
+    "task": "Generation & Inverse Design",
+    "usage": "Cross-referenced with entries 8, 9, 15; tests how much models depend on known structure prototypes; a comparison study overlapping with the CSPBench test set",
+    "agent_review": {
+      "paper_id": "paper_839350f2faa087b4",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 3,
+        "G": 2,
+        "U": 3,
+        "P": 2,
+        "E": 1,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "linked_papers": [
+      "Deep generative CSP & prototype-dependence test"
+    ],
+    "proposing_paper": "DEEP GENERATIVE CRYSTAL STRUCTURE PREDICTION: A BENCHMARK STUDY AND A CONTROLLED TEST OF PROTOTYPE DEPENDENCE",
+    "citations": [],
+    "task_type": "Generation & Inverse Design",
+    "review": {
+      "paper_id": "paper_839350f2faa087b4",
+      "scores": {
+        "O": 3,
+        "A": 1,
+        "I": 3,
+        "G": 2,
+        "U": 3,
+        "P": 2,
+        "E": 1,
+        "R": 0,
+        "C": 0
+      },
+      "source": "final_table"
+    },
+    "score": 1.67,
+    "score_source": "agent"
   }
 ]
